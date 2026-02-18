@@ -1,0 +1,7 @@
+{
+  "name": "uber 3.0 (Backup)",
+  "description": "adicionado efeito no botao do card de soclicitaçao de viagem e dinamico no mapa online",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
